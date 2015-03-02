@@ -18,7 +18,7 @@
 
 
 ##Wiring
-Pins on the CC3000:              Pins on the Microcontroller:
+Pins on the CC3000 -> Pins on the Microcontroller:
 * IRQ  (Interrupt Request)  ->     Any pin with INT# (i.e. INT0, INT1, INT2, ...).
 * VBEN (Enable)             ->     Any standard GPIO.
 * CS   (Chip Select)        ->     Connect to Slave Select (SS).
